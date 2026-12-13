@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:09090b,55:06b6d4,100:22d3ee&section=header&text=Esyion&fontSize=48&fontColor=e4e4e7&fontAlignY=42&desc=Software%20Engineer%20%C2%B7%20Tools%20%26%20AI%20Integrations&descSize=16&descAlignY=66&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:09090b,55:06b6d4,100:22d3ee&section=header&text=Esyion&fontSize=48&fontColor=e4e4e7&fontAlignY=42&desc=Software%20Engineer%20%C2%B7%20Desktop%20Tools%20%C2%B7%20AI%20Workflows&descSize=16&descAlignY=66&animation=fadeIn" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1200&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+small%2C+fast+tools+I+actually+use;Backend+systems+in+Java+%26+Node.js%2C+desktop+apps+in+Tauri;Connecting+LLMs+to+everyday+workflows" alt="Typing SVG" />
@@ -14,6 +14,14 @@
 </p>
 
 </div>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/esyion/esyion/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/esyion/esyion/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/esyion/esyion/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
 
 ---
 
@@ -48,15 +56,7 @@ Most of my open-source projects start from small annoyances in my own workflow â
 
 ---
 
-## Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/esyion/esyion/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/esyion/esyion/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/esyion/esyion/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
+## Stats
 
 <p align="center">
   <picture>
